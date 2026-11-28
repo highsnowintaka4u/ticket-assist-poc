@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_last" />
+        <EditText android:id="@+id/editLastName" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" android:importantForAutofill="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_first" />
+        <EditText android:id="@+id/editFirstName" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" android:importantForAutofill="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_last_kana" />
+        <EditText android:id="@+id/editLastKana" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_first_kana" />
+        <EditText android:id="@+id/editFirstKana" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_postal" />
+        <EditText android:id="@+id/editPostal" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_pref" />
+        <EditText android:id="@+id/editPrefecture" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_city" />
+        <EditText android:id="@+id/editCity" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_street" />
+        <EditText android:id="@+id/editStreet" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_building" />
+        <EditText android:id="@+id/editBuilding" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_phone" />
+        <EditText android:id="@+id/editPhone" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="phone" android:importantForAutofill="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_email" />
+        <EditText android:id="@+id/editEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" android:importantForAutofill="no" />
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_save" />
+        <Button android:id="@+id/btnShow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_show" />
+        <Button android:id="@+id/btnReset" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_reset" />
+        <Button android:id="@+id/btnHome" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_home" />
+        <TextView android:id="@+id/txtResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="12dp" />
+    </LinearLayout>
+</ScrollView>

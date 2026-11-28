@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_last" />
+        <EditText android:id="@+id/splitLastName" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" android:importantForAutofill="yes" android:autofillHints="personFamilyName" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_first" />
+        <EditText android:id="@+id/splitFirstName" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" android:importantForAutofill="yes" android:autofillHints="personGivenName" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_last_kana" />
+        <EditText android:id="@+id/splitLastKana" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="yes" android:autofillHints="jp.furigana.family" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_first_kana" />
+        <EditText android:id="@+id/splitFirstKana" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="yes" android:autofillHints="jp.furigana.given" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_postal1" />
+        <EditText android:id="@+id/splitPostal1" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:importantForAutofill="yes" android:autofillHints="jp.postalCode.1" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_postal2" />
+        <EditText android:id="@+id/splitPostal2" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:importantForAutofill="yes" android:autofillHints="jp.postalCode.2" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_pref" />
+        <EditText android:id="@+id/splitPrefecture" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="yes" android:autofillHints="jp.prefecture" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_city" />
+        <EditText android:id="@+id/splitCity" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="yes" android:autofillHints="jp.city" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_street" />
+        <EditText android:id="@+id/splitStreet" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="yes" android:autofillHints="jp.street" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_building" />
+        <EditText android:id="@+id/splitBuilding" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:importantForAutofill="yes" android:autofillHints="jp.building" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_phone1" />
+        <EditText android:id="@+id/splitPhone1" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="phone" android:importantForAutofill="yes" android:autofillHints="jp.phone.1" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_phone2" />
+        <EditText android:id="@+id/splitPhone2" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="phone" android:importantForAutofill="yes" android:autofillHints="jp.phone.2" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_phone3" />
+        <EditText android:id="@+id/splitPhone3" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="phone" android:importantForAutofill="yes" android:autofillHints="jp.phone.3" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_email2" />
+        <EditText android:id="@+id/splitEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" android:importantForAutofill="yes" android:autofillHints="emailAddress" />
+        <Button android:id="@+id/btnClear" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_clear" />
+        <Button android:id="@+id/btnStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_status" />
+        <Button android:id="@+id/btnComplete" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_complete" />
+        <Button android:id="@+id/btnHome" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_home" />
+        <TextView android:id="@+id/txtResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="12dp" />
+    </LinearLayout>
+</ScrollView>

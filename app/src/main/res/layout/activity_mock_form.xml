@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_name" />
+        <EditText android:id="@+id/formName" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textPersonName" android:importantForAutofill="yes" android:autofillHints="personName" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_furigana" />
+        <EditText android:id="@+id/formFurigana" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="text" android:importantForAutofill="yes" android:autofillHints="jp.furigana" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_postal" />
+        <EditText android:id="@+id/formPostal" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="text" android:importantForAutofill="yes" android:autofillHints="postalCode" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_address" />
+        <EditText android:id="@+id/formAddress" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textPostalAddress" android:importantForAutofill="yes" android:autofillHints="streetAddressLine1" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_phone" />
+        <EditText android:id="@+id/formPhone" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="phone" android:importantForAutofill="yes" android:autofillHints="phone" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_email" />
+        <EditText android:id="@+id/formEmail" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textEmailAddress" android:importantForAutofill="yes" android:autofillHints="emailAddress" />
+
+        <Button android:id="@+id/btnClear" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_clear" />
+        <Button android:id="@+id/btnStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_status" />
+        <Button android:id="@+id/btnComplete" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_complete" />
+        <Button android:id="@+id/btnHome" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/btn_home" />
+        <TextView android:id="@+id/txtResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="12dp" />
+    </LinearLayout>
+</ScrollView>

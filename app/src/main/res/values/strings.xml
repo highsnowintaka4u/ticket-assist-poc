@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ticket Assist PoC</string>
+    <string name="home_edit">入力情報を登録・編集</string>
+    <string name="home_form">自動入力検証用フォームを開く</string>
+    <string name="home_note">架空のテストデータのみ登録してください。</string>
+    <string name="label_name">氏名</string>
+    <string name="label_furigana">フリガナ</string>
+    <string name="label_postal">郵便番号</string>
+    <string name="label_address">住所</string>
+    <string name="label_phone">電話番号</string>
+    <string name="label_email">メールアドレス</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_show">保存内容を確認</string>
+    <string name="btn_reset">データ初期化</string>
+    <string name="btn_clear">入力内容クリア</string>
+    <string name="btn_status">自動入力状態確認</string>
+    <string name="btn_complete">入力完了確認</string>
+    <string name="btn_home">ホームに戻る</string>
+    <string name="home_autofill_settings">自動入力サービスを設定する</string>
+    <string name="lbl_last">姓</string>
+    <string name="lbl_first">名</string>
+    <string name="lbl_last_kana">セイ</string>
+    <string name="lbl_first_kana">メイ</string>
+    <string name="lbl_postal1">郵便番号(前3桁)</string>
+    <string name="lbl_postal2">郵便番号(後4桁)</string>
+    <string name="lbl_pref">都道府県</string>
+    <string name="lbl_city">市区町村</string>
+    <string name="lbl_street">番地</string>
+    <string name="lbl_building">建物名</string>
+    <string name="lbl_phone1">電話番号(1)</string>
+    <string name="lbl_phone2">電話番号(2)</string>
+    <string name="lbl_phone3">電話番号(3)</string>
+    <string name="lbl_email2">メールアドレス</string>
+    <string name="home_split_form">分割フォーム(姓名・住所・電話を別欄)を開く</string>
+</resources>
