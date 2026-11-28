@@ -24,7 +24,7 @@ gradle testDebugUnitTest assembleDebug # APK: app/build/outputs/apk/debug/app-de
 | APK ビルド、`INTERNET` 権限なし | 確認済み |
 | 起動、登録、再起動後の保持、初期化(画面操作) | OK(利用者の実機報告。詳細未記録) |
 | Autofill 候補の表示、6 項目の入力、`jp.furigana` の認識、分割フォーム | OK(利用者の実機報告。表示方法・項目別は未記録) |
-| 対象外アプリへ情報を出さないこと(実機) | **未検証**(コード上は PackagePolicy で拒否、単体テスト済み) |
+| 対象外アプリへ情報を出さないこと(実機) | Chrome で候補が出ないことを利用者が確認。ただし Chrome の自動入力サービス設定は未確認で、他アプリでも **未検証**(コード上は PackagePolicy で拒否、単体テスト済み) |
 | Android Keystore の実動作 | **未検証**(JVM テストは通常の AES 鍵で代替。`androidTest` は書いたがコンパイルのみ、実行は端末で `gradle connectedDebugAndroidTest`) |
 
 ## 構成
