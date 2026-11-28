@@ -22,8 +22,8 @@ gradle testDebugUnitTest assembleDebug # APK: app/build/outputs/apk/debug/app-de
 |---|---|
 | ユニットテスト(暗号化・保存・判定・パッケージ制限・分割値) 18 件 | 成功(CI 可) |
 | APK ビルド、`INTERNET` 権限なし | 確認済み |
-| 起動、登録、再起動後の保持、初期化(画面操作) | **未検証(実機が必要)** |
-| Autofill 候補の表示、6 項目の入力、`jp.furigana` の認識 | **未検証(実機が必要)** |
+| 起動、登録、再起動後の保持、初期化(画面操作) | OK(利用者の実機報告。詳細未記録) |
+| Autofill 候補の表示、6 項目の入力、`jp.furigana` の認識、分割フォーム | OK(利用者の実機報告。表示方法・項目別は未記録) |
 | 対象外アプリへ情報を出さないこと(実機) | **未検証**(コード上は PackagePolicy で拒否、単体テスト済み) |
 | Android Keystore の実動作 | **未検証**(JVM テストは通常の AES 鍵で代替。`androidTest` は書いたがコンパイルのみ、実行は端末で `gradle connectedDebugAndroidTest`) |
 
